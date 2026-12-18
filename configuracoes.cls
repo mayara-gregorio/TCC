@@ -211,12 +211,8 @@
 
 %--------------------------------Dedicatória-----------------------------------
 \newcommand{\dedicatoriaTexto}{
-    A Deus, aos meus pais e ao meu irmão,
-    que me apoiaram e me incentivaram a
-    realizá-lo nos momentos em que mais
-    necessitei.
+    A Deus, a quem dedico não apenas este trabalho, mas toda a minha vida.
 }
-
 %--------------------------------Epígrafe------------------=-------------------
 \newcommand{\epigrafeTexto}{
     \hspace*{8cm}
@@ -225,9 +221,7 @@
             \raggedleft
             \justifying
                 \noindent
-                “A leitura do mundo precede a leitura da
-                palavra.”
-
+                \textit{``Grandes coisas fez o Senhor por nós, e, por isso, estamos alegres."} \\
         \end{spacing}
     \end{minipage}
 }
@@ -239,8 +233,7 @@
         \begin{spacing}{1} 
             \raggedleft
                 \noindent
-                 Paulo Freire.
- 
+                    (Salmos 126:3)
         \end{spacing}
     \end{minipage}
 }
@@ -281,7 +274,7 @@
             
         \vspace{-0.1cm}
             
-        \caption*{Serviço de Catalogação da Biblioteca, IFMA, Campus Timon Eliana Mendes (Bibliotecária) CRB-13/742}
+        %\caption*{Serviço de Catalogação da Biblioteca, IFMA, Campus Timon Eliana Mendes (Bibliotecária) CRB-13/742}
         %Legenda debaixo%
             
         \label{fichaCatalográfica}
@@ -527,30 +520,30 @@
 \newcommand{\TextoListaDeAbreviaturas}{
     \novoBlocoPreTextual{
         \noindent
-        ACM \hspace{1cm} Associação para Máquinas de Computação \\
-        API \hspace{1cm} Interface de Programação de Aplicações \\
-        AVL \hspace{1cm} Adelson-Velsky e Landis \\
-        BERT \hspace{1cm} Representações de Codificadores Bidirecionais de Transformadores \\
-        BPMN \hspace{1cm} \textit{Business Process Model and Notation} \\
-        CAPES \hspace{1cm} Coordenação de Aperfeiçoamento de Pessoal de Nível Superior \\
-        GGUF \hspace{1cm} Formato Unificado Gerado por GPT \\
-        GPU \hspace{1cm} Unidade de Processamento Gráfico \\
-        GPT \hspace{1cm} Transformador Generativo Pré-Treinado \\
-        IEEE \hspace{1cm} Instituto de Engenheiros Eletricistas e Eletrônicos \\
-        IFMA \hspace{1cm} Instituto Federal de Educação, Ciência e Tecnologia do Maranhão \\
-        LGPD \hspace{1cm} Lei Geral de Proteção de Dados Pessoais \\
-        LLM \hspace{1cm} Modelo de Linguagem de Grande Escala \\
-        LTS \hspace{1cm} Suporte de Longo Prazo \\
-        MDC \hspace{1cm} Máximo Divisor Comum \\
-        PDF \hspace{1cm} Formato Portátil de Documento \\
-        RAG \hspace{1cm} Geração Aumentada por Recuperação \\
-        RAM \hspace{1cm} Memória de Acesso Aleatório \\
-        RF \hspace{1cm} Requisito Funcional \\
-        RLS \hspace{1cm} Segurança em Nível de Linha \\
-        RNF \hspace{1cm} Requisito Não Funcional \\
-        SBC \hspace{1cm} Sociedade Brasileira de Computação \\
-        TCC \hspace{1cm} Trabalho de Conclusão de Curso \\
-        TF-IDF \hspace{1cm} Frequência do Termo--Inverso da Frequência nos Documentos \\
+        ACM  Associação para Máquinas de Computação \\
+        API  Interface de Programação de Aplicações \\
+        AVL  Adelson-Velsky e Landis \\
+        BERT  Representações de Codificadores Bidirecionais de Transformadores \\
+        BPMN  \textit{Business Process Model and Notation} \\
+        CAPES  Coordenação de Aperfeiçoamento de Pessoal de Nível Superior \\
+        GGUF  Formato Unificado Gerado por GPT \\
+        GPU  Unidade de Processamento Gráfico \\
+        GPT  Transformador Generativo Pré-Treinado \\
+        IEEE  Instituto de Engenheiros Eletricistas e Eletrônicos \\
+        IFMA  Instituto Federal de Educação, Ciência e Tecnologia do Maranhão \\
+        LGPD  Lei Geral de Proteção de Dados Pessoais \\
+        LLM  Modelo de Linguagem de Grande Escala \\
+        LTS  Suporte de Longo Prazo \\
+        MDC  Máximo Divisor Comum \\
+        PDF  Formato Portátil de Documento \\
+        RAG  Geração Aumentada por Recuperação \\
+        RAM  Memória de Acesso Aleatório \\
+        RF  Requisito Funcional \\
+        RLS  Segurança em Nível de Linha \\
+        RNF  Requisito Não Funcional \\
+        SBC  Sociedade Brasileira de Computação \\
+        TCC  Trabalho de Conclusão de Curso \\
+        TF-IDF  Frequência do Termo--Inverso da Frequência nos Documentos
     }
 }
 
