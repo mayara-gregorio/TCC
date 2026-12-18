@@ -110,7 +110,7 @@
 
 %----------------------------Título do trabalho--------------------------------
 \newcommand{\titulo}
-    {\textbf{DESENVOLVIMENTO DE UM ASSISTENTE EDUCACIONAL BASEADO EM LLM E RAG PARA IDENTIFICAÇÃO DE DIFICULDADES DE APRENDIZAGEM DISCENTE E APOIO AOS DOCENTES NO PLANEJAMENTO DE AULAS}}
+    {\textbf{ASSISTENTE EDUCACIONAL BASEADO EM LLM E RAG PARA IDENTIFICAÇÃO DE DIFICULDADES DE APRENDIZAGEM DISCENTE E APOIO AOS DOCENTES NO PLANEJAMENTO DE AULAS}}
 
 %-------------------------------Subtítulo--------------------------------------
 \newcommand{\subTitulo}
@@ -597,7 +597,7 @@
 
     \textbf{F1-score} - Métrica de avaliação que combina precisão e revocação por meio da média harmônica, permitindo analisar o desempenho de um sistema de classificação.
 
-    \textbf{Inferência} - Processo pelo qual um modelo de inteligência artificial utiliza seus parâmetros e os dados recebidos para produzir uma saída, como uma resposta ou classificação.
+    \textbf{Inferência} - Processo pelo qual um modelo de Inteligência Artificial utiliza seus parâmetros e os dados recebidos para produzir uma saída, como uma resposta ou classificação.
 
     \textbf{Matriz de confusão} - Representação tabular que compara as classificações previstas por um modelo com as categorias de referência, permitindo identificar acertos e erros.
 

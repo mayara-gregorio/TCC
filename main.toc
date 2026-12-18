@@ -25,15 +25,15 @@
 \contentsline {subsubsection}{\numberline {4.2.3}{\fontsize {12pt}{14pt}\selectfont Execução da classificação}}{34}{}%
 \contentsline {subsubsection}{\numberline {4.2.4}{\fontsize {12pt}{14pt}\selectfont Métricas e análises de erros}}{35}{}%
 \contentsline {subsubsection}{\numberline {4.2.5}{\fontsize {12pt}{14pt}\selectfont Aspectos éticos}}{36}{}%
-\contentsline {subsection}{\numberline {4.3}{\fontsize {12pt}{14pt}\selectfont Uso de inteligência artificial generativa}}{36}{}%
+\contentsline {subsection}{\numberline {4.3}{\fontsize {12pt}{14pt}\selectfont Uso de Inteligência Artificial Generativa}}{36}{}%
 \contentsline {section}{\numberline {5}{\fontsize {12pt}{14pt}\selectfont RESULTADOS}}{37}{}%
 \contentsline {subsection}{\numberline {5.1}{\fontsize {12pt}{14pt}\selectfont A plataforma desenvolvida}}{37}{}%
 \contentsline {subsection}{\numberline {5.2}{\fontsize {12pt}{14pt}\selectfont Execução do experimento}}{45}{}%
 \contentsline {subsection}{\numberline {5.3}{\fontsize {12pt}{14pt}\selectfont Desempenho da classificação}}{47}{}%
 \contentsline {subsection}{\numberline {5.4}{\fontsize {12pt}{14pt}\selectfont Análise dos erros}}{48}{}%
 \contentsline {subsection}{\numberline {5.5}{\fontsize {12pt}{14pt}\selectfont Discussão e limitações}}{51}{}%
-\contentsline {section}{\numberline {6}{\fontsize {12pt}{14pt}\selectfont CONCLUSÃO}}{53}{}%
-\contentsline {section}{\numberline {}{\textbf {REFERÊNCIAS}}}{57}{}%
+\contentsline {section}{\numberline {6}{\fontsize {12pt}{14pt}\selectfont CONCLUSÃO}}{54}{}%
+\contentsline {section}{\numberline {}{\textbf {REFERÊNCIAS}}}{58}{}%
 \babel@toc {brazilian}{}\relax 
 \babel@toc {brazilian}{}\relax 
 \babel@toc {brazilian}{}\relax 
@@ -282,5 +282,5 @@
 \babel@toc {brazilian}{}\relax 
 \babel@toc {brazilian}{}\relax 
 \babel@toc {brazilian}{}\relax 
-\contentsline {section}{\numberline {}{\textbf {GLOSSÁRIO}}}{65}{}%
+\contentsline {section}{\numberline {}{\textbf {GLOSSÁRIO}}}{66}{}%
 \contentsfinish 
