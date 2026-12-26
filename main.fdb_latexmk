@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1794957468.45024 "main.bcf" "main.bbl" "main" 1794961254.91598 0
-  "main.bcf" 1794961254.77646 130458 887cde1a3184d02b6875bcccef1c10d6 "pdflatex"
+["biber main"] 1794957468.45024 "main.bcf" "main.bbl" "main" 1798246991.20126 0
+  "main.bcf" 1798246991.10068 130458 887cde1a3184d02b6875bcccef1c10d6 "pdflatex"
   "referencias.bib" 1794922804.34444 32986 cedd65d5efb4bbdfef9ad543c421ae99 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1794961248.35617 "/home/user/Projetos/TCC/main.tex" "main.pdf" "main" 1794961254.91634 0
+["pdflatex"] 1798246986.77174 "/home/user/Projetos/TCC/main.tex" "main.pdf" "main" 1798246991.20155 0
   "/etc/texmf/web2c/texmf.cnf" 1794717128.72688 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/user/Projetos/TCC/main.tex" 1794961237.99202 3065 0a68ae34edce326f0c3a4d66caf9c62c ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -165,16 +165,16 @@
   "IMAGENS/tela_topico_resumo_duvidas.png" 1794728000 109155 dd2447265a8ba3fa58f4fbb97d7eec72 ""
   "IMAGENS/tela_topico_trechos_recuperados.png" 1794728000 78645 6492c6ef186898b26759ea4820b1f10a ""
   "abstract.tex" 1794945479.69172 2361 1bb941b16cfbe03e83209c83df2572e0 ""
-  "agradecimentos.tex" 1794958974.4841 1552 92af59afc5f8895548d4bb17fc324880 ""
+  "agradecimentos.tex" 1798246986.56579 1552 22010e07dd0cf5ef266743b2d3ae5324 ""
   "conclusao.tex" 1794937248.3993 6211 b35a61b0dea5396f2e68eb530b26730f ""
   "configuracoes.cls" 1794959748.47589 36902 dce6bb2d5753650e993a0019a4f46ead ""
   "declaracaoia.tex" 1794940186.37794 2652 83c02fa9c89f183d05c6ea5afe29ea2e ""
   "introducao.tex" 1794894557.90738 4983 317469efe4a582185061a139f82e4eec ""
-  "main.aux" 1794961254.51746 46620 edf3fb7326366d07118717e33ceaeb31 "pdflatex"
+  "main.aux" 1798246990.90869 46620 edf3fb7326366d07118717e33ceaeb31 "pdflatex"
   "main.bbl" 1794957470.17844 155952 2e5ba5d70806a7566a4dd13d00bc35a3 "biber main"
-  "main.run.xml" 1794961254.77882 2444 e580da6de250851f9a4d7b3387ef97ef "pdflatex"
+  "main.run.xml" 1798246991.10247 2444 e580da6de250851f9a4d7b3387ef97ef "pdflatex"
   "main.tex" 1794961237.99202 3065 0a68ae34edce326f0c3a4d66caf9c62c ""
-  "main.toc" 1794961254.77882 12143 daa43e3a5e5ef927311bdb047c00d3ff "pdflatex"
+  "main.toc" 1798246991.10247 12143 daa43e3a5e5ef927311bdb047c00d3ff "pdflatex"
   "metodo.tex" 1794937261.09594 23828 3af7403b22cb99e3980a5284b74419f0 ""
   "objetivos.tex" 1794888979.62448 1722 c6e44d57bc8ffbf55b70e812cd7772d9 ""
   "referencial.tex" 1794915416.21926 31982 7874992eb071dbbddcde7ebf490bfbfa ""
