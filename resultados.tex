@@ -56,7 +56,7 @@
 \telatopicotrechos
 
 \novoBlocoTexto{
-    O controle de acesso é aplicado no próprio banco de dados, por políticas de segurança em nível de linha (RLS) que restringem cada conversa e as suas mensagens ao aluno que as criou (RNF02 e RNF03). Além disso, cada rota da aplicação confere se o usuário participa da disciplina, e as instruções enviadas à LLM tratam a dúvida e os fragmentos como dados, com a orientação de ignorar comandos contidos neles.
+    O controle de acesso é aplicado no próprio banco de dados, por políticas de segurança em nível de linha (RLS) que restringem cada conversa e as suas mensagens ao aluno que as criou (RNF02 e RNF03). Além disso, cada rota da aplicação confere se o usuário participa da disciplina e as instruções enviadas à LLM tratam a dúvida e os fragmentos como dados, com a orientação de ignorar comandos contidos neles.
 }
 
 \novoBlocoTexto{
@@ -169,7 +169,7 @@ Figura~\ref{fig:tela-chat}\, \\ \hline
 }
 
 \novoBlocoTexto{
-    As 1.416 perguntas traduzidas foram enviadas pelo \textit{chat} a partir de uma única conta de aluno, criada para o teste; por isso, a página de cada tópico registra um único aluno com dúvidas (Figura \ref{fig:tela-topico-resumos}). Todas as perguntas foram classificadas em um dos 12 tópicos da disciplina, e o painel registrou 1.416 dúvidas classificadas, uma para cada pergunta do conjunto (Figura~\ref{fig:tela-painel}). Para cada pergunta, o banco de dados armazenou a pergunta, o tópico atribuído, o grau de confiança, os fragmentos recuperados e o resumo (RF13).
+    As 1.416 perguntas traduzidas foram enviadas pelo \textit{chat} a partir de uma única conta de aluno, criada para o teste; por isso, a página de cada tópico registra um único aluno com dúvidas (Figura \ref{fig:tela-topico-resumos}). Todas as perguntas foram classificadas em um dos 12 tópicos da disciplina e o painel registrou 1.416 dúvidas classificadas, uma para cada pergunta do conjunto (Figura~\ref{fig:tela-painel}). Para cada pergunta, o banco de dados armazenou a pergunta, o tópico atribuído, o grau de confiança, os fragmentos recuperados e o resumo (RF13).
 }
 
 \novoBlocoTexto{
@@ -248,7 +248,7 @@ Envio automatizado &
 \subsection{{\fontsize{12pt}{14pt}\selectfont Desempenho da classificação}}
 \label{sec:secao-5-3}
 \novoBlocoTexto{
-    Das 1.416 perguntas do conjunto de referência, a plataforma atribuiu 1.180 ao mesmo tópico da referência, o que corresponde a uma acurácia de 83,33\%. Esse valor é quatro vezes o parâmetro mínimo definido na seção~\ref{sec:metricas-analise-erros}, de 20,8\%, obtido ao atribuir todas as perguntas ao tópico mais frequente. Todas as perguntas foram classificadas em um dos 12 tópicos da disciplina, e a Tabela~\ref{tab:desempenho-classificacao-topico} apresenta o desempenho em cada um deles, as médias macro e a acurácia geral.
+    Das 1.416 perguntas do conjunto de referência, a plataforma atribuiu 1.180 ao mesmo tópico da referência, o que corresponde a uma acurácia de 83,33\%. Esse valor é quatro vezes o parâmetro mínimo definido na seção~\ref{sec:metricas-analise-erros}, de 20,8\%, obtido ao atribuir todas as perguntas ao tópico mais frequente. Todas as perguntas foram classificadas em um dos 12 tópicos da disciplina e a Tabela~\ref{tab:desempenho-classificacao-topico} apresenta o desempenho em cada um deles, as médias macro e a acurácia geral.
 }
 
 
@@ -353,7 +353,7 @@ Grafo & 139 & 148 & 133 & 89,86 & 95,68 & 92,68 \\ \hline
 }
 
 \novoBlocoTexto{
-    A leitura das perguntas do conjunto aponta três causas prováveis. A primeira é a divisão diferente dos tópicos. No conjunto, Revisão de Python reúne perguntas sobre recursos da linguagem, e 58 das suas 295 perguntas citam listas, vetores (\textit{arrays}), matrizes ou tuplas. No material da disciplina, as listas do Python são o conteúdo do tópico Listas, para o qual a plataforma levou 63 perguntas de Revisão de Python, 39 delas entre essas 58. As outras 24 tratam de outros recursos da linguagem, como laços de repetição, tipos mutáveis e imutáveis, cadeias de caracteres (\textit{strings}) e dicionários, e parte desses assuntos também aparece no material de Listas, que apresenta a lista como sequência mutável e percorre os seus elementos com a função \textit{enumerate}.
+    A leitura das perguntas do conjunto aponta quatro causas prováveis. A primeira é a divisão diferente dos tópicos. No conjunto, Revisão de Python reúne perguntas sobre recursos da linguagem, e 58 das suas 295 perguntas citam listas, vetores (\textit{arrays}), matrizes ou tuplas. No material da disciplina, as listas do Python são o conteúdo do tópico Listas, para o qual a plataforma levou 63 perguntas de Revisão de Python, 39 delas entre essas 58. As outras 24 tratam de outros recursos da linguagem, como laços de repetição, tipos mutáveis e imutáveis, cadeias de caracteres (\textit{strings}) e dicionários, e parte desses assuntos também aparece no material de Listas, que apresenta a lista como sequência mutável e percorre os seus elementos com a função \textit{enumerate}.
 }
 
 \novoBlocoTexto{
@@ -362,6 +362,10 @@ Grafo & 139 & 148 & 133 & 89,86 & 95,68 & 92,68 \\ \hline
 
 \novoBlocoTexto{
     A terceira são termos com mais de um sentido. Em Pilhas, 37 das 196 perguntas tratam da pilha como região de memória (\textit{heap}, memória, estouro de pilha) e 19 citam recursão ou a pilha de chamadas. No material, a memória aparece no tópico Ponteiros e a pilha de chamadas no de Recursão, para os quais foram levadas 9 e 10 perguntas de Pilhas; as 9 levadas a Ponteiros tratam todas da pilha como memória do programa, como a alocação de memória na pilha, o estouro de \textit{buffer} e o registrador de ponteiro de pilha. Do mesmo modo, 7 das 14 perguntas de Nós citam árvore, raiz, folha ou filho, e as 6 perguntas de Nós atribuídas a Árvore binária de busca tratam dos nós de uma árvore.
+}
+
+\novoBlocoTexto{
+    A quarta são perguntas vagas, onde a pergunta não trás elementos suficientes para determinar o tópico correto. É o caso de ``Por que o equilíbrio é importante para operações eficientes?'', rotulada na referência como Árvore Binária de Busca e atribuída pela plataforma a tópico Revisão de Python. Os próprios autores do conjunto reconhecem a presença de perguntas vagas ou mal estruturadas \parencite{zaman2024dataset}. 
 }
 
 \novoBlocoTexto{
@@ -405,6 +409,11 @@ Quais são os benefícios e os desafios da alocação de memória na pilha (\tex
 Pilhas &
 Ponteiros \\ \hline
 
+Pergunta vaga &
+Por que o equilíbrio é importante para operações eficientes? &
+Árvore Binária de Busca &
+Revisão de Python \\ \hline
+
 \end{tabularx}
 
 {\fontsize{10pt}{12pt}\selectfont
@@ -447,5 +456,5 @@ Mesmo com esse nível de concordância, uma em cada seis perguntas (16,67\%) foi
 }
 
 \novoBlocoTexto{
-O experimento tem limitações. As perguntas foram escritas em inglês e traduzidas automaticamente, parte dos rótulos de referência indica o tema da aula, e não o assunto da pergunta; os próprios autores reconhecem que o conjunto contém perguntas vagas ou mal estruturadas \parencite{zaman2024dataset}. Os itens do conteúdo programático foram gerados a partir dos tópicos extraídos do conjunto de referência, e as descrições dos tópicos extraídas do plano são enviadas à LLM na classificação, o que pode ter favorecido a concordância obtida (seção~\ref{sec:preparacao-disciplina}). Além disso, avaliou-se uma única disciplina, em uma única execução, com um único modelo e uma única configuração, sem medir a variação entre execuções, e as perguntas foram enviadas por automação, a partir de uma única conta, e não por estudantes de uma turma real. A etapa em que surgiu cada divergência não foi quantificada. Por fim, o material da disciplina foi elaborado a partir de apostilas para o experimento, e não pelo professor da disciplina, e a qualidade das respostas e dos resumos não foi avaliada.
+O experimento tem limitações. As perguntas foram escritas em inglês e traduzidas automaticamente, parte dos rótulos de referência indica o tema da aula, e não o assunto da pergunta; os próprios autores reconhecem que o conjunto contém perguntas vagas ou mal estruturadas \parencite{zaman2024dataset}. Os itens do conteúdo programático foram gerados a partir dos tópicos extraídos do conjunto de referência, e as descrições dos tópicos extraídas do plano são enviadas à LLM na classificação, o que pode ter favorecido a concordância obtida (seção~\ref{sec:preparacao-disciplina}). Além disso, avaliou-se uma única disciplina, em uma única execução, com um único modelo e uma única configuração, sem medir a variação entre execuções, e as perguntas foram enviadas por automação, a partir de uma única conta, e não por estudantes de uma turma real. A etapa em que surgiu cada divergência não foi quantificada. Por fim, o material da disciplina foi elaborado a partir de apostilas para o experimento, e não pelo professor da disciplina e a qualidade das respostas e dos resumos não foi avaliada.
 }
